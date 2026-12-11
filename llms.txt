@@ -1,0 +1,19 @@
+# watermarked-proof-delivery-sharing
+
+> A typed Python workflow for watermarking shipment documents before external sharing.
+
+## What this repository proves
+
+User outcome: A focused shipment workflow with a runnable script and a typed decision boundary.
+Use case: logistics document sharing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.pdf.watermark`
+
+Infrai capabilities used: pdf.watermark, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/test_shipment_documents.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
